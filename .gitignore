@@ -1,0 +1,61 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# =========================
+# Packaging / build
+# =========================
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# OS / Editor
+# =========================
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# =========================
+# Environment variables
+# =========================
+.env
+
+# =========================
+# Test / cache
+# =========================
+.pytest_cache/
+.mypy_cache/
+
+# =========================
+# Data artifacts (optional)
+# Uncomment if you add generated embeddings later
+# =========================
+# data/embeddings/
+# data/index/
+
+# =========================
+# Endee runtime artifacts (future)
+# =========================
+# endee_data/
+# ndd*

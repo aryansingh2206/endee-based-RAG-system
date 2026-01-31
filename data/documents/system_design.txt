@@ -1,0 +1,2 @@
+CAP theorem states that a distributed system can only guarantee
+two out of Consistency, Availability, and Partition Tolerance.
