@@ -30,22 +30,7 @@ The system follows a standard **RAG pipeline**:
 
 ##  System Architecture
 
-```
-Documents
-   ↓
-Chunking
-   ↓
-Embedding
-   ↓
-Vector Store (Endee / Mock)
-   ↓
-Similarity Retrieval
-   ↓
-Grounded Answer Generation
-   ↓
-FastAPI /query Endpoint
-```
-
+<img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/70eaad9c-66eb-44c0-9db6-bb00743477f8" />
 ---
 
 ##  Vector Database: Endee
